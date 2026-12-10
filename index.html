@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<title>Ferry Captain / Vapur Kaptanı</title>
+<meta name="description" content="A tiny pixel-art Bosphorus ferry game. Steer through the current and traffic, dock gently.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1 id="title">Ferry Captain</h1>
+  <div class="tools">
+    <button id="btnLang" aria-label="Language">TR</button>
+    <button id="btnMute" aria-label="Mute">SND</button>
+    <button id="btnMenu" aria-label="Menu">MENU</button>
+  </div>
+</header>
+<main>
+  <div id="stage">
+    <canvas id="cv" width="240" height="400" aria-label="Game view"></canvas>
+    <div id="hud">
+      <div id="route"></div>
+      <div id="stats"><span id="hTime"></span><span id="hSpd"></span></div>
+      <div class="bars"><label id="lFuel"></label><i><b id="bFuel"></b></i><label id="lCom"></label><i><b id="bCom"></b></i></div>
+      <div id="toast"></div>
+    </div>
+    <div id="overlay"></div>
+  </div>
+  <div id="controls">
+    <div class="grp"><button data-k="left" aria-label="Rudder left">&#9664;</button><button data-k="right" aria-label="Rudder right">&#9654;</button></div>
+    <button id="btnHorn" aria-label="Horn">HORN</button>
+    <div class="grp"><button data-k="up" aria-label="Throttle up">&#9650;</button><button data-k="down" aria-label="Throttle down">&#9660;</button></div>
+  </div>
+</main>
+<footer>Made with Claude &middot; <a href="https://tugrulcan.com/" target="_blank" rel="noopener">tugrulcan.com</a></footer>
+<script src="physics.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
