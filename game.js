@@ -10,7 +10,7 @@
   // ---------- data ----------
   var LEVELS = [
     { a: 'Eminönü', b: 'Üsküdar', sy: 330, ey: 250, par: 12, traffic: 3, fog: 0, night: 0, storm: 0,
-      radio: { en: 'Eminönü tower to Captain. Gulls on the quay, tea on the stove. The current nudges north, so aim a little south. Easy does it.', tr: 'Eminönü kulesi, Kaptan\'a. İskelede martılar, ocakta çay var. Akıntı kuzeye iter, biraz güneyi hedefle. Sakin ol.' },
+      radio: { en: 'Eminönü tower to Captain. Gulls on the quay, tea on the stove. The current runs south from the Black Sea, so aim a little north. Easy does it.', tr: 'Eminönü kulesi, Kaptan\'a. İskelede martılar, ocakta çay var. Akıntı Karadeniz'den güneye akar, biraz kuzeyi hedefle. Sakin ol.' },
       done: { en: 'Smooth docking. The simit seller salutes you.', tr: 'Pürüzsüz yanaşma. Simitçi sana selam duruyor.' } },
     { a: 'Karaköy', b: 'Kadıköy', sy: 340, ey: 215, par: 13, traffic: 5, fog: 0, night: 0, storm: 0,
       radio: { en: 'Karaköy here. A tanker is out for a stroll, they never hurry. Give the big ones room, captain.', tr: 'Karaköy burada. Bir tanker gezintide, hiç acele etmezler. Büyüklere yol ver kaptan.' },
@@ -29,10 +29,10 @@
       done: { en: 'Legend of the Bosphorus. Free tea for life.', tr: 'Boğaz\'ın efsanesi. Ömür boyu bedava çay.' } }
   ];
   var TXT = {
-    en: { title: 'Ferry Captain', play: 'Set sail', cont: 'Continue', levels: 'Routes', how: 'Arrows/WASD: throttle and rudder. Space: horn. M: mute. Cross from the European pier (left) to the Asian pier (right). The current pushes north, strongest mid-channel. Dock gently: ground speed under the limit. Avoid ships and their wakes; do not turn hard at speed.',
+    en: { title: 'Ferry Captain', play: 'Set sail', cont: 'Continue', levels: 'Routes', how: 'Arrows/WASD: throttle and rudder. Space: horn. M: mute. Cross from the European pier (left) to the Asian pier (right). The current runs south from the Black Sea, strongest mid-channel. Dock gently: ground speed under the limit. Avoid ships and their wakes; do not turn hard at speed.',
       time: 'Time', fuel: 'Fuel', comfort: 'Comfort', speed: 'Speed', dockok: 'DOCK OK', toofast: 'Too fast to dock!', bump: 'Bump!', wake: 'Wake!', shore: 'Shore!', fuelout: 'Out of fuel!',
       onTime: 'On time', total: 'Total', best: 'Best', stars: 'Stars', pax: 'Passengers', next: 'Next route', retry: 'Retry', menu: 'Menu', start: 'Cast off', radio: 'Harbour Master', locked: 'locked', arrived: 'Docked at', end: 'You have crossed all six routes!', reset: 'Reset progress', resume: 'Resume', paused: 'Paused', cond: ['', 'Fog', 'Night', 'Storm'] },
-    tr: { title: 'Vapur Kaptanı', play: 'Demir al', cont: 'Devam', levels: 'Hatlar', how: 'Oklar/WASD: gaz ve dümen. Boşluk: korna. M: sessiz. Avrupa iskelesinden (sol) Asya iskelesine (sağ) geç. Akıntı kuzeye iter, orta kanalda en güçlüdür. Yumuşak yanaş: yer hızı sınırın altında olsun. Gemilerden ve kıç dalgalarından kaçın; hızlıyken sert dönme.',
+    tr: { title: 'Vapur Kaptanı', play: 'Demir al', cont: 'Devam', levels: 'Hatlar', how: 'Oklar/WASD: gaz ve dümen. Boşluk: korna. M: sessiz. Avrupa iskelesinden (sol) Asya iskelesine (sağ) geç. Akıntı güneye iter, orta kanalda en güçlüdür. Yumuşak yanaş: yer hızı sınırın altında olsun. Gemilerden ve kıç dalgalarından kaçın; hızlıyken sert dönme.',
       time: 'Süre', fuel: 'Yakıt', comfort: 'Konfor', speed: 'Hız', dockok: 'YANAŞ', toofast: 'Yanaşmak için çok hızlı!', bump: 'Çarpma!', wake: 'Dalga!', shore: 'Kıyı!', fuelout: 'Yakıt bitti!',
       onTime: 'Zamanında', total: 'Toplam', best: 'En iyi', stars: 'Yıldız', pax: 'Yolcu', next: 'Sonraki hat', retry: 'Tekrar', menu: 'Menü', start: 'Palamarı çöz', radio: 'Liman Reisi', locked: 'kilitli', arrived: 'Yanaşıldı:', end: 'Altı hattı da geçtin!', reset: 'İlerlemeyi sıfırla', resume: 'Sürdür', paused: 'Duraklatıldı', cond: ['', 'Sis', 'Gece', 'Fırtına'] }
   };

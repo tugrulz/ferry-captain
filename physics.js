@@ -6,19 +6,19 @@
     LEFT: 60, RIGHT: 180,        // water spans x in [LEFT, RIGHT]
     MAXSPEED: 32,                // px/s through water
     DOCK_MAX: 12,                // max ground speed (px/s) to dock
-    CURRENT_EDGE: 1.5,           // northward current at shore
-    CURRENT_MID: 9,              // northward current mid-channel
+    CURRENT_EDGE: 1.5,           // southward current at shore (Black Sea to Marmara)
+    CURRENT_MID: 9,              // southward current mid-channel
     HULL: 5
   };
 
-  // Surface current (px/s). Flows north (negative y); parabolic profile: strongest mid-channel.
+  // Surface current (px/s). Flows south (positive y), Black Sea to Marmara, as the real Bosphorus surface current does; parabolic profile: strongest mid-channel.
   function currentAt(x, y, t, k) {
     k = k == null ? 1 : k;
     var mid = (P.LEFT + P.RIGHT) / 2, half = (P.RIGHT - P.LEFT) / 2;
     var u = (x - mid) / half;
     var prof = Math.max(0, 1 - u * u);
     var base = P.CURRENT_EDGE + (P.CURRENT_MID - P.CURRENT_EDGE) * prof;
-    return { x: Math.sin(y * 0.05 + t * 0.6) * 1.2 * prof * k, y: -base * k };
+    return { x: Math.sin(y * 0.05 + t * 0.6) * 1.2 * prof * k, y: base * k };
   }
 
   function clamp(v, a, b) { return v < a ? a : v > b ? b : v; }
